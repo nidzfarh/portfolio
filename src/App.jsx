@@ -8,8 +8,25 @@ export default function PortfolioWebsite() {
     },
     {
       title: "Vehicle Parking Management System",
-      description:
-        "Developed a smart parking management platform with real-time slot reservation, automated billing, role-based access control, caching, and background job processing. https://vehicle-parking-app-h5ek.onrender.com",
+      description: (
+  <>
+    Developed a smart parking management platform with real-time slot
+    reservation, automated billing, role-based access control, caching,
+    and background job processing.
+
+    <br />
+    <br />
+
+    <a
+      href="https://vehicle-parking-app-h5ek.onrender.com"
+      target="_blank"
+      rel="noreferrer"
+      className="text-cyan-400 underline hover:text-cyan-300"
+    >
+      Live Demo →
+    </a>
+  </>
+),
       tech: ["Flask", "Redis", "SQLite", "Celery"],
     },
     {
